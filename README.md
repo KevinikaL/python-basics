@@ -1,0 +1,2 @@
+- --no-package creates a simple Python project without a separate package folder.
+- --quiet runs the command without showing all the extra messages in the terminal.
