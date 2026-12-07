@@ -58,7 +58,15 @@ def describe_point(x, y):
 print(describe_point(0, 0))
 print(describe_point(0, 5))
 print(describe_point(3, 0))
-print(describe_point(3, 4))   
+print(describe_point(3, 4))  
+
+def to_hex(r, g, b):
+    """Return the color as a hexadecimal string."""
+    return f"#{r:02x}{g:02x}{b:02x}"
+
+print(to_hex(255, 165, 0))
+print(to_hex(0, 128, 128))
+print(to_hex(255, 255, 255))
 
 # I thought Copilot would suggest testing negative numbers,
 # but it mentioned decimals instead. I made my docstring
