@@ -69,3 +69,9 @@ def first_within(target, color_dict, limit):
 
 print(first_within(colors["teal"], colors, 200))
 print(first_within((128, 128, 128), colors, 100))
+
+# Calculate every color's distance from blue
+print(distances_from(colors["blue"], colors))
+
+# Find all colors within 250 of blue
+print(within(colors["blue"], colors, 250))
